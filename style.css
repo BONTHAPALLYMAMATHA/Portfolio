@@ -1,0 +1,133 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#b192c4;
+color:white;
+}
+
+/* Header */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#083f58;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+nav a:hover{
+color:#9b72d0;
+}
+
+/* Hero Section */
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:60px 8%;
+flex-wrap:wrap;
+}
+
+.hero-content h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero-content h2{
+color:#00d4ff;
+margin-bottom:15px;
+}
+
+/* Buttons */
+.buttons{
+margin-top:20px;
+}
+
+.btn{
+background:#00d4ff;
+color:black;
+padding:10px 20px;
+border-radius:20px;
+text-decoration:none;
+margin-right:10px;
+}
+
+.btn:hover{
+background:#00aacc;
+}
+
+.btn-outline{
+border:2px solid #00d4ff;
+padding:10px 20px;
+border-radius:20px;
+color:#00d4ff;
+text-decoration:none;
+}
+
+.btn-outline:hover{
+background:#00d4ff;
+color:black;
+}
+
+/* Profile Image */
+.profile-card{
+width:250px;
+height:250px;
+border-radius:50%;
+overflow:hidden;
+border:5px solid #00d4ff;
+}
+
+.profile-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* Section Box */
+.glass{
+background:#1e272b;
+padding:30px;
+margin:40px 8%;
+border-radius:15px;
+}
+
+/* Projects */
+.project-container{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.project-card{
+background:#659ab0;
+padding:20px;
+border-radius:10px;
+min-width:220px;
+text-align:center;
+}
+
+.project-card:hover{
+background:#00d4ff;
+color:black;
+}
+
+/* Footer */
+footer{
+text-align:center;
+padding:20px;
+background:#b857ae;
+margin-top:40px;
+}

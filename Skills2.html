@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Projects</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#a886ca;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+h1{
+margin-bottom:20px;
+}
+
+.skill-btn{
+padding:10px 20px;
+margin:10px;
+border:none;
+border-radius:20px;
+background:rgb(180, 68, 188);
+color:#121313;
+cursor:pointer;
+}
+
+.skill-btn:hover{
+background:#ddd;
+}
+
+.project-container{
+display:none;
+margin-top:30px;
+}
+
+.project-container.active{
+display:block;
+}
+
+.project-container a{
+display:block;
+margin:10px auto;
+width:200px;
+padding:10px;
+background:white;
+color:#764ba2;
+text-decoration:none;
+border-radius:10px;
+}
+
+.project-container a:hover{
+background:#ddd;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>My Skills</h1>
+
+<!-- SKILL BUTTONS -->
+<button class="skill-btn" onclick="show('html')">HTML</button>
+<button class="skill-btn" onclick="show('css')">CSS</button>
+<button class="skill-btn" onclick="show('js')">JavaScript</button>
+
+<!-- HTML PROJECTS -->
+<div id="html" class="project-container">
+<a href="Http/Lists.html" target="_blank">Listing</a>
+<a href="Http/My mini Project.html" target="_blank">My Mini Project</a>
+<a href="Http/listcreation.html" target="_blank">list Creation</a>
+<a href="Http/Resume.html" target="_blank">Resume</a>
+<a href="../Portfolio/" target="_blank">headings</a>
+<a href="Http/Containers.html" target="_blank">Containers</a>
+<a href="Http/semantictags.html" target="_blank">semantictags</a>
+<a href="Http/Timetable.html" target="_blank">Media Queries 2</a>
+<a href="Http/Timetable.html" target="_blank">Timetable</a>
+
+</div>
+
+<!-- CSS PROJECTS-->
+<div id="css" class="project-container">
+<a href="Animation/index.html">Animation</a>
+<a href="Bootstrap/bootstrap.html" target="_blank">bootstrap</a>
+<a href="Bootstrap/Document.html" target="_blank">Document</a>
+<a href="CSS/Card.html" target="_blank">Card</a>
+<a href="CSS/Mart.html" target="_blank">mart</a>
+<a href="CSS/Feedback.html" target="_blank">Feedback</a>
+<a href="CSS/Login.html" target="_blank">Login</a>
+<a href="CSS/Restaurants.html" target="_blank">Restaurants</a>
+<a href="MedianQueries/index.html" target="_blank"> Timetable</a> 
+<a href="Navtagproject/index.html" target="_blank"> Nav Project</a>
+<a href="Practice/index1.html" target="_blank"> Student Table</a>
+
+</div>
+
+<!-- JS PROJECTS -->
+<div id="js" class="project-container">
+<a href="Bootstrap/JavaScriptArrays/JavaScript/AgePridiction.html">AgePridiction</a>
+<a href="Bootstrap/JavaScriptArrays/JavaScript/Login.html">Login Form</a>
+<a href="Bootstrap/JavaScriptArrays/JavaScript/counter.html">counter</a>
+<a href="Bootstrap/bootstrap.html"> BootStrap</a>
+<a href="Bootstrap/JavaScriptArrays/JavaScript/Calculator.html">Calculator</a>
+<a href="Bootstrap/JavaScriptArrays/JavaScript/background.html">Background color change</a>
+<a href="Bootstrap/JavaScriptArrays/JavaScript/Studenttask.html">Taskcode</a>
+<a href="Portfolio/toss.html">Toss</a>
+</div>
+
+<script>
+function show(id){
+
+// Hide all sections
+document.querySelectorAll('.project-container')
+.forEach(section => section.classList.remove('active'));
+
+// Show selected section
+document.getElementById(id).classList.add('active');
+
+}
+</script>
+
+</body>
+</html>

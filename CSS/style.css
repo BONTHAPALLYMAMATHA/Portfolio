@@ -1,0 +1,22 @@
+.background{
+         
+  background-image: url("image2.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; 
+  align-items: center;
+  background-color: rgb(126, 170, 170);
+}
+
+
+.container{
+    text-align: center;
+    align-content: center;
+    font-family: Roboto;
+    font-size: 50px;
+}
+.center
+{
+    text-align: center;
+    
+}

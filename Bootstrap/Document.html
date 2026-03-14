@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+    </body>
+    <script>
+        //creating an h1 element
+     const h1Element = document.createElement("h1");
+     h1Element.textContent = "welcome to javascript";
+     document.body.appendChild(h1Element);
+     h1Element.id="heading";
+     h1Element.classList.add("main-heading");
+     //creating a paragraph element
+        const pelement = document.createElement("p");
+        pElement.textContent = "javascript is a programming language";
+        document.body.appendChild(pElement);
+        pElement.setAttribute("id","pvalue");
+        //creating a button element
+        const button = document.createElement("button");
+        button.textContent = "click me";
+        document.body.appendChild(button);
+        //onclick
+        button.addEventListener("click",function()
+        {
+       document.body.style.backgroundColor="green";
+       h1Element.style.color="red";
+       pElement.style.color="blue";
+       
+        });
+     </script>
+
+</html>

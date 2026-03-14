@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="Hindi"> 
+<head>
+    
+    <title>APPLICATION FORM</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <h3>STUDENT ADMISSSION FORM</h3>
+        <fieldset>
+            <legend>PERSONAL DETAILS</legend>
+            <label>FULL NAME</label><br>
+            <input type = "text" autofocus placeholder="enter full name" required>
+             <br><hr>
+            <label>EMAIL</label><br>
+            <input type = "email" autofocus placeholder="enter email " required>
+            <br><hr>
+            <label>PASSWORD</label><br>
+            <input type ="password"autofocus placeholder= "enter password" required>
+            <br><hr>
+
+            <label>TELEPHONE NUMBER</label><br>
+<input type = "tel" pattern = "[0-9]{10}" autofocus placeholder="enter 10 digit number" required>
+<br><hr>
+<label> DATE OF BIRTH</label><br>
+<input type = "date" autofocus placeholder = "enter date of birth "required>
+<br><hr>
+<label>age</label>
+<input type vw= "number" autofocus placeholder="enter ur age" min = "17" max = "60">
+        </fieldset>
+        <div>
+<input type ="submit" value ="submit">
+
+            </fieldset>
+      
+       
+        <fieldset>
+            <legend>
+                academic information
+            </legend>
+            <label> previous school name</label>
+            <input type ="text" placeholder="enter your previous school name">
+            <br> <br>
+            <select>
+                <label> select </label>
+                <option >ece</option>
+                <option >cse</option>
+                <option >mech</option>
+                <option >civil</option>
+                <option >IT</option>
+            </select>
+            <br>
+            <br>
+            <label>
+                branch
+            </label>
+            <input type ="text" list ="branches" placeholder ="select your branch">
+            <datalist id ="branches">
+                <option >ece</option>
+                <option >cse</option>
+                <option >mech</option>
+                <option >civil</option>
+                <option >IT</option>
+                </datalist>
+                <br><br>
+                <label> percentage </label>
+                <input type ="range" min ="0" max ="100">
+                <br> <br>
+
+        </fieldset>
+        <fieldset>
+            <legend>preferences</legend>
+            <label>Gender</label>
+            <input type ="radio" name="gender1">female
+       <input type ="radio" name="gender1">male
+       <br> <hr>
+       <label> languages</label>
+       <input type="checkbox">English
+       <input type="checkbox">Hindi
+       <input type="checkbox">Telugu
+        </fieldset>
+        <button>submit</button>
+        <button>cancel</button>
+        </form>
+    </body>
+</html>
+        
+    

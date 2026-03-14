@@ -1,0 +1,13 @@
+background{
+ background-image: url("image1.jpg");
+    background-repeat: no-repeat;
+    background-size: "800";
+}
+
+.center {
+  height: 300vh;            
+  display: flex;
+  width: "400";
+  justify-content: center;  
+  align-items: center;      
+}

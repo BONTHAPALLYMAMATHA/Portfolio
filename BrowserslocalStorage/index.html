@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<head>
+</head>
+<body>
+    <script>
+        localStorage.setItem("name","Mamatha");
+        localStorage.setItem("id",JSON.stringify(8917));
+        localStorage.setItem("city","Hyderabad");
+        let products = ("mobile","tv","laptop");
+        localStorage.setItem("products list",JSON.stringify(products));
+        let students = 
+        {
+            name: "akshaya",
+            rollno:123,
+    percentage:95,
+        };
+        localStorage.setItem("student.object",JSON.stringify(students));
+        console.log(localStorage.getItem("name"));
+        console.log(JSON.parse(localStorage.getItem("id")));
+        
+    </script>
+</body>
